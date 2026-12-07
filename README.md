@@ -2,6 +2,10 @@
 
 # Laravel Go Quebec Vendors
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-quebec-vendors?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-quebec-vendors/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-quebec-vendors/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-quebec-vendors/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-quebec-vendors?style=flat-square)](LICENSE.md)
+
 Vendor register under Quebec Law 25 for [Laravel for Go](https://go.laravel.com): the service providers and third parties you communicate personal information to, the written contract terms of s. 18.3, the privacy impact assessment before communicating outside Quebec (s. 17), periodic reviews and offboarding. `Issues` tells what each vendor still owes.
 
 Go port of [jeffersongoncalves/laravel-quebec-vendors](https://github.com/jeffersongoncalves/laravel-quebec-vendors).
